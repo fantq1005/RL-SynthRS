@@ -1,3 +1,5 @@
+
+
 # RL-SynthRS
 
 ##  Quick Start
@@ -29,7 +31,7 @@ After training, a configuration `.txt` file will be saved in the `config/` direc
 Use the generated configuration file to synthesize images:
 
 ```bash
-python renderer.py --config config/your_config_file.txt
+python renderer.py config/your_config_file.txt
 ```
 
 The generated synthetic images will be saved automatically for use in further training or evaluation of object detection models.
